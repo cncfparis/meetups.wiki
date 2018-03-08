@@ -1,10 +1,12 @@
+## **Meetup Title:** Meetup #**{NUMBER}** @**{SPONSOR}**: **{MEETUP TOPIC}**
+
 Hi Everyone,
 
 Our next meetup will be great, with a fabulous line up of speakers! from {COMPANY}, {COMPANY}.
 
 SPEAKERS:
 
-- {NAME} from {COMPANY}: {TITLE} with {NAME} from {COMPANY}: {TITLE}
+- **{NAME}** from **{COMPANY}**: **{TITLE}** with **{NAME}** from **{COMPANY}**: **{TITLE}**
 
 Please find the agenda detail below:
 
@@ -12,17 +14,17 @@ Please find the agenda detail below:
 
 TITLE :
 
-{TITLE}
+**{TITLE}**
 
 Speaker :
 
-{NAME}
+**{NAME}**
 
-{BIO}
+**{BIO}**
 
 Abstract :
 
-{ABSTRACT}
+**{ABSTRACT}**
 
 ---------------------------
 
